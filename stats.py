@@ -13,8 +13,6 @@ def get_chars_count(text):
 
 
 def sort_chars_count(chars_count):
-    # {"a":"kiwi"} # dict
-    # [("a","kiwi")] # list
     chars_count_list = list(chars_count.items())
 
     def get_value(item):
